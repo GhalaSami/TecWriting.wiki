@@ -1,3 +1,3 @@
 # Calculator App
 
-[functions description] ( # task oriented documentation)
+# overall view of the calculator app (functional documentation)
