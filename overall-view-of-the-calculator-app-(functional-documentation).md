@@ -4,7 +4,7 @@
 - Perform basic calculations such as addition, subtraction, multiplication, and division
 - Do scientific operations such as trigonometric, logarithmic, and exponential functions
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-AssistanceDeveloper/blob/master/rufous-5111260_640.jpg)
+![image](https://github.com/GhalaSami/TecWriting/blob/main/calculator-with-modern-flat-style_3322-74.avif)
 
 
 ## It contains three panel:
