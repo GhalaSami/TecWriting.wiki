@@ -20,9 +20,9 @@ For more information's watch this video:
  
 <div align="left">
     <a href="https://youtu.be/WzePMBCHMhA?si=SYAgBqnh8jiW8Xs3"> 
-       <img src="https://img.youtube.com/vi/Z-v=WzePMBCHMhA"
+       <img src="https://img.youtube.com/vi/Z-vWzePMBCHMhA/0.jpg"
 style="width:100%;"> 
-     </a>
+      </a>
 </div>
 
 
