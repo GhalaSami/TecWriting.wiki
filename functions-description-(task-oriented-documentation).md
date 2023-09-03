@@ -16,10 +16,15 @@ How to use the calculator app:
 4.  repeat the steps (2 & 3) until you finish all the numbers 
 5.  click = and see the result on the screen
 
-
+For more information's watch this video: 
+ 
 <div align="left">
     <a href="https://youtu.be/WzePMBCHMhA?si=SYAgBqnh8jiW8Xs3"> 
-       <img src="https://img.youtube.com/vi/Z-si=SYAgBqnh8jiW8Xs3"
+       <img src="https://img.youtube.com/vi/Z-v=WzePMBCHMhA"
 style="width:100%;"> 
      </a>
 </div>
+
+
+
+[if you have any questions](mailto:Student@gmail.com)
